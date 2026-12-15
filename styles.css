@@ -1195,3 +1195,20 @@ footer {
   background: none;
   transform: none;
 }
+
+.social-placeholder {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-placeholder svg {
+  flex-shrink: 0;
+}
+
+.social-placeholder:hover {
+  color: #b77d69;
+}
