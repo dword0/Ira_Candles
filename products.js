@@ -17,7 +17,7 @@ const IRA_PRODUCTS = [
     scent: "Creamy vanilla · soft musk",
     weight: "200g",
     description: "A soft, comforting scent for slow mornings and cosy evenings.",
-    image: "images/PXL_20261011_111000854.jpg"
+    image: "images/1000339800.jpg"
   }, 
   {
     id: "Floral Morning",
