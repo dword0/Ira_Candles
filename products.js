@@ -2,8 +2,8 @@
 // Replace the sample names, prices, descriptions and image URLs with your real products.
 // Set orderLink to your Instagram profile URL or WhatsApp number once ready.
 const IRA_SETTINGS = {
-  instagramUrl: "", // Example: "https://www.instagram.com/yourusername/"
-  whatsappNumber: "", // International format, digits only. Example India: "919876543210"
+  instagramUrl: "", // Example: "https://www.instagram.com/madebyira.co/"
+  whatsappNumber: "", // International format, digits only. Example India: "917559987939"
   currency: "₹"
 };
 
@@ -18,7 +18,7 @@ const IRA_PRODUCTS = [
     weight: "200g",
     description: "A soft, comforting scent for slow mornings and cosy evenings.",
     image: "images/PXL_20261011_111000854.jpg"
-  },
+  }, 
   {
     id: "Floral Morning",
     name: "Floral Morning",
@@ -50,7 +50,7 @@ const IRA_PRODUCTS = [
     scent: "Sweet orange · neroli",
     weight: "180g",
     description: "A bright, uplifting blend fow slow evenings.",
-    image: "images/PXL_20261216_184909166.jpg"
+    image: "images/1000339835.jpg"
   },
   {
     id: "citrus_bloom",
@@ -62,5 +62,39 @@ const IRA_PRODUCTS = [
     weight: "180g",
     description: "A bright, uplifting blend that brings a little sunshine indoors.",
     image: "images/PXL_20261216_181857992.jpg"
+  },
+  {
+    id: "Jade_kingdom",
+    name: "Jade Kingdom",
+    price: 269,
+    category: "fresh",
+    tag: "Fresh pick",
+    scent: "Sweet orange · neroli",
+    weight: "180g",
+    description: "A bright, uplifting blend that brings a little sunshine indoors.",
+    image: "images/1000339833.jpg"
+  },
+  {
+    id: "Atlantis",
+    name: "Altantis",
+    price: 799,
+    category: "fresh",
+    tag: "Fresh pick",
+    scent: "Sweet orange · neroli",
+    weight: "180g",
+    description: "A bright, uplifting blend that brings a little sunshine indoors.",
+    image: "images/1000339829.jpg"
+  },
+  {
+    id: "T_lite_talk",
+    name: "T-Lite Talk",
+    price: 299,
+    category: "fresh",
+    tag: "Fresh pick",
+    scent: "Sweet orange · neroli",
+    weight: "180g",
+    description: "A bright, uplifting blend that brings a little sunshine indoors.",
+    image: "images/1000339804.jpg"
   }
+  
 ];
