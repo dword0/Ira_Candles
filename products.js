@@ -22,7 +22,7 @@ const IRA_PRODUCTS = [
   {
     id: "Floral Morning",
     name: "Floral Morning",
-    price: 149,
+    price: 249,
     category: "floral",
     tag: "Soft floral",
     scent: "Fresh rose · peony",
@@ -33,7 +33,7 @@ const IRA_PRODUCTS = [
   {
     id: "Orange_evening",
     name: "Orange Evening",
-    price: 199,
+    price: 299,
     category: "warm",
     tag: "Evening ritual",
     scent: "Amber · sandalwood",
@@ -44,7 +44,7 @@ const IRA_PRODUCTS = [
   {
     id: "Nighty_night",
     name: "Nighty Night",
-    price: 199,
+    price: 249,
     category: "fresh",
     tag: "Fresh pick",
     scent: "Sweet orange · neroli",
@@ -55,7 +55,7 @@ const IRA_PRODUCTS = [
   {
     id: "citrus_bloom",
     name: "Citrus Bloom",
-    price: 249,
+    price: 199,
     category: "fresh",
     tag: "Fresh pick",
     scent: "Sweet orange · neroli",
